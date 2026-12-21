@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="en" dir="ltr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Break Lease Penalty Calculator UAE: Cost of Early Termination</title>
+<meta name="description" content="Calculate the early termination penalty on your UAE lease. Enter rent and the penalty months in your contract to compare leaving with staying.">
+<link rel="canonical" href="https://uaitoolsdaily.github.io/uae-tenancy-ejari-guide/break-lease-penalty-calculator-uae.html">
+<link rel="alternate" hreflang="en" href="https://uaitoolsdaily.github.io/uae-tenancy-ejari-guide/break-lease-penalty-calculator-uae.html">
+<link rel="alternate" hreflang="ar" href="https://uaitoolsdaily.github.io/uae-tenancy-ejari-guide/ar-break-lease-penalty-calculator-uae.html">
+<link rel="stylesheet" href="style.css">
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"FAQPage","mainEntity":[{"@type":"Question","name":"What is the penalty for breaking a lease in Dubai?","acceptedAnswer":{"@type":"Answer","text":"It follows your contract. One to two months of rent is common."}},{"@type":"Question","name":"Can I negotiate the penalty?","acceptedAnswer":{"@type":"Answer","text":"Often yes, especially if you help find a replacement tenant."}}]}</script>
+</head>
+<body>
+<header><div class="wrap"><a href="./">UAE Tenancy and Ejari Guide</a><a class="lang" href="ar-break-lease-penalty-calculator-uae.html">العربية</a></div></header>
+<main class="wrap">
+<h1>Break Lease Penalty Calculator</h1>
+<p class="lead">What does leaving your lease early cost?</p>
+<form id="f" class="card" novalidate>
+  <label for="rent">Yearly rent (AED)</label>
+  <input id="rent" name="rent" type="number" min="0" step="any" inputmode="decimal" placeholder="e.g. 80000">
+  <label for="pen">Penalty in your contract (months of rent)</label>
+  <input id="pen" name="pen" type="number" min="0" step="any" inputmode="decimal" placeholder="2" value="2">
+  <label for="left">Months left on the lease (optional)</label>
+  <input id="left" name="left" type="number" min="0" step="any" inputmode="decimal" placeholder="6" value="">
+  <button type="submit">Calculate</button>
+  <div id="err" class="err" role="alert"></div>
+</form>
+<div id="result" class="card" aria-live="polite"></div>
+<div class="ad"></div>
+<div class="note"><strong>General information only.</strong> Rules mainly describe Dubai (Law 26 of 2007, Law 33 of 2008 and Decree 43 of 2013) and other emirates differ. Your tenancy contract and the Rental Dispute Centre decide your case. Notice periods and fees are commonly cited figures: confirm them with the official source. Not legal advice.</div>
+<h2>What decides the penalty</h2><p>The penalty is set by your tenancy contract. Many contracts use one to two months of rent, but terms vary. If a clause is missing or unclear, the Rental Dispute Centre can decide. A written agreement with the landlord is the safest route.</p>
+<h2>Frequently asked questions</h2>
+<details><summary>What is the penalty for breaking a lease in Dubai?</summary><p>It follows your contract. One to two months of rent is common.</p></details>
+<details><summary>Can I negotiate the penalty?</summary><p>Often yes, especially if you help find a replacement tenant.</p></details>
+<h2>More tools</h2>
+<ul><li><a href="./">Notice deadline</a></li><li><a href="break-lease-penalty-calculator-uae.html">Break lease cost</a></li><li><a href="prorated-rent-calculator-uae.html">Pro-rated rent</a></li><li><a href="security-deposit-refund-calculator-uae.html">Deposit refund</a></li><li><a href="ejari-registration-checklist-uae.html">Ejari checklist</a></li><li><a href="examples.html">Examples</a></li><li><a href="https://uaitoolsdaily.github.io/uae-gratuity/">End of service gratuity calculator</a></li><li><a href="https://uaitoolsdaily.github.io/uae-vat-calculator/">VAT, property fees and corporate tax calculators</a></li><li><a href="https://uaitoolsdaily.github.io/uae-car-loan-calculator/">UAE car loan EMI calculator</a></li><li><a href="https://uaitoolsdaily.github.io/uae-expat-letters/">Free UAE letter templates and checklists</a></li><li><a href="https://uaitoolsdaily.github.io/uae-salary-calculator/">UAE salary, overtime and cost of living calculators</a></li><li><a href="https://uaitoolsdaily.github.io/uae-visa-fines-guide/">UAE visa overstay fine and Golden Visa tools</a></li><li><a href="https://uaitoolsdaily.github.io/uae-renters-tools/">Dubai rent increase and renters tools</a></li><li><a href="https://uaitoolsdaily.github.io/uae-holidays-planner/">UAE public holidays 2027 and leave planner</a></li><li><a href="https://uaitoolsdaily.github.io/uae-finance-calculators/">UAE loan, credit card and debt calculators</a></li><li><a href="https://uaitoolsdaily.github.io/uae-traffic-fines-guide/">UAE traffic fines, black points and Salik calculators</a></li><li><a href="https://uaitoolsdaily.github.io/uae-zakat-gold-calculators/">UAE zakat, gold and savings calculators</a></li><li><a href="https://uaitoolsdaily.github.io/uae-business-setup-costs/">UAE business setup cost estimator</a></li><li><a href="https://uaitoolsdaily.github.io/uae-remittance-calculator/">UAE money transfer and exchange rate calculator</a></li><li><a href="https://uaitoolsdaily.github.io/uae-ramadan-eid-hub/">UAE Ramadan, Eid dates and leave tools</a></li><li><a href="https://uaitoolsdaily.github.io/uae-cost-of-living-budget/">UAE monthly budget and cost of living planner</a></li><li><a href="https://uaitoolsdaily.github.io/uae-job-seeker-toolkit/">UAE job offer, notice period and salary tools</a></li></ul>
+</main>
+<footer><div class="wrap">© UAE Tenancy and Ejari Guide · <a href="privacy.html">Privacy</a> · General information only.</div></footer>
+<script>
+(function(){
+var f=document.getElementById("f"),out=document.getElementById("result"),err=document.getElementById("err");
+function money(n){return "AED "+n.toLocaleString("en-US",{minimumFractionDigits:2,maximumFractionDigits:2});}
+function fail(m){err.textContent=m;err.style.display="block";out.style.display="none";}
+function show(h){err.style.display="none";out.innerHTML=h;out.style.display="block";out.scrollIntoView({behavior:"smooth",block:"nearest"});}
+f.addEventListener("submit",function(e){e.preventDefault();
+var r=parseFloat(f.rent.value),p=parseFloat(f.pen.value),m=parseFloat(f.left.value)||0;
+if(!(r>0)||isNaN(p))return fail("Please enter the yearly rent and the penalty in months.");
+var mr=r/12,pen=mr*p,rest=mr*m;
+show('<div>Early termination penalty</div><div class="big">'+money(pen)+'</div><table><tr><td>Monthly rent</td><td>'+money(mr)+'</td></tr>'+(m>0?'<tr><td>Rent for remaining months</td><td>'+money(rest)+'</td></tr><tr><td>Saving vs staying</td><td>'+money(rest-pen)+'</td></tr>':'')+'</table><p>Check the exact penalty in your contract: it is usually 1 to 2 months and can be negotiated.</p>');
+});
+})();
+</script>
+</body>
+</html>
