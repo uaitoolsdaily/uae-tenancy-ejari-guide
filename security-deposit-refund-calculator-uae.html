@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="en" dir="ltr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Security Deposit Refund Calculator UAE: What You Get Back</title>
+<meta name="description" content="Calculate your expected security deposit refund in the UAE after damage and unpaid bills.">
+<link rel="canonical" href="https://uaitoolsdaily.github.io/uae-tenancy-ejari-guide/security-deposit-refund-calculator-uae.html">
+<link rel="alternate" hreflang="en" href="https://uaitoolsdaily.github.io/uae-tenancy-ejari-guide/security-deposit-refund-calculator-uae.html">
+<link rel="alternate" hreflang="ar" href="https://uaitoolsdaily.github.io/uae-tenancy-ejari-guide/ar-security-deposit-refund-calculator-uae.html">
+<link rel="stylesheet" href="style.css">
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"FAQPage","mainEntity":[{"@type":"Question","name":"How much is a security deposit?","acceptedAnswer":{"@type":"Answer","text":"Commonly 5% of yearly rent for unfurnished and 10% for furnished, but it depends on the contract."}},{"@type":"Question","name":"Can the landlord deduct for normal wear?","acceptedAnswer":{"@type":"Answer","text":"Normally no. Deductions should be for damage beyond normal use or unpaid amounts."}}]}</script>
+</head>
+<body>
+<header><div class="wrap"><a href="./">UAE Tenancy and Ejari Guide</a><a class="lang" href="ar-security-deposit-refund-calculator-uae.html">العربية</a></div></header>
+<main class="wrap">
+<h1>Security Deposit Refund Calculator</h1>
+<p class="lead">See what should come back after deductions.</p>
+<form id="f" class="card" novalidate>
+  <label for="dep">Security deposit (AED)</label>
+  <input id="dep" name="dep" type="number" min="0" step="any" inputmode="decimal" placeholder="e.g. 4000">
+  <label for="dmg">Damage deductions claimed (AED)</label>
+  <input id="dmg" name="dmg" type="number" min="0" step="any" inputmode="decimal" placeholder="0" value="0">
+  <label for="unp">Unpaid rent or bills (AED)</label>
+  <input id="unp" name="unp" type="number" min="0" step="any" inputmode="decimal" placeholder="0" value="0">
+  <button type="submit">Calculate</button>
+  <div id="err" class="err" role="alert"></div>
+</form>
+<div id="result" class="card" aria-live="polite"></div>
+<div class="ad"></div>
+<div class="note"><strong>General information only.</strong> Rules mainly describe Dubai (Law 26 of 2007, Law 33 of 2008 and Decree 43 of 2013) and other emirates differ. Your tenancy contract and the Rental Dispute Centre decide your case. Notice periods and fees are commonly cited figures: confirm them with the official source. Not legal advice.</div>
+<h2>Protect your deposit</h2><ul><li>Photograph the property at move-in and move-out.</li><li>Keep paid DEWA and cooling bills and your final readings.</li><li>Ask for an itemised list of any deduction.</li><li>Disputes can go to the Rental Dispute Centre.</li></ul>
+<h2>Frequently asked questions</h2>
+<details><summary>How much is a security deposit?</summary><p>Commonly 5% of yearly rent for unfurnished and 10% for furnished, but it depends on the contract.</p></details>
+<details><summary>Can the landlord deduct for normal wear?</summary><p>Normally no. Deductions should be for damage beyond normal use or unpaid amounts.</p></details>
+<h2>More tools</h2>
+<ul><li><a href="./">Notice deadline</a></li><li><a href="break-lease-penalty-calculator-uae.html">Break lease cost</a></li><li><a href="prorated-rent-calculator-uae.html">Pro-rated rent</a></li><li><a href="security-deposit-refund-calculator-uae.html">Deposit refund</a></li><li><a href="ejari-registration-checklist-uae.html">Ejari checklist</a></li><li><a href="examples.html">Examples</a></li><li><a href="https://uaitoolsdaily.github.io/uae-gratuity/">End of service gratuity calculator</a></li><li><a href="https://uaitoolsdaily.github.io/uae-vat-calculator/">VAT, property fees and corporate tax calculators</a></li><li><a href="https://uaitoolsdaily.github.io/uae-car-loan-calculator/">UAE car loan EMI calculator</a></li><li><a href="https://uaitoolsdaily.github.io/uae-expat-letters/">Free UAE letter templates and checklists</a></li><li><a href="https://uaitoolsdaily.github.io/uae-salary-calculator/">UAE salary, overtime and cost of living calculators</a></li><li><a href="https://uaitoolsdaily.github.io/uae-visa-fines-guide/">UAE visa overstay fine and Golden Visa tools</a></li><li><a href="https://uaitoolsdaily.github.io/uae-renters-tools/">Dubai rent increase and renters tools</a></li><li><a href="https://uaitoolsdaily.github.io/uae-holidays-planner/">UAE public holidays 2027 and leave planner</a></li><li><a href="https://uaitoolsdaily.github.io/uae-finance-calculators/">UAE loan, credit card and debt calculators</a></li><li><a href="https://uaitoolsdaily.github.io/uae-traffic-fines-guide/">UAE traffic fines, black points and Salik calculators</a></li><li><a href="https://uaitoolsdaily.github.io/uae-zakat-gold-calculators/">UAE zakat, gold and savings calculators</a></li><li><a href="https://uaitoolsdaily.github.io/uae-business-setup-costs/">UAE business setup cost estimator</a></li><li><a href="https://uaitoolsdaily.github.io/uae-remittance-calculator/">UAE money transfer and exchange rate calculator</a></li><li><a href="https://uaitoolsdaily.github.io/uae-ramadan-eid-hub/">UAE Ramadan, Eid dates and leave tools</a></li><li><a href="https://uaitoolsdaily.github.io/uae-cost-of-living-budget/">UAE monthly budget and cost of living planner</a></li><li><a href="https://uaitoolsdaily.github.io/uae-job-seeker-toolkit/">UAE job offer, notice period and salary tools</a></li></ul>
+</main>
+<footer><div class="wrap">© UAE Tenancy and Ejari Guide · <a href="privacy.html">Privacy</a> · General information only.</div></footer>
+<script>
+(function(){
+var f=document.getElementById("f"),out=document.getElementById("result"),err=document.getElementById("err");
+function money(n){return "AED "+n.toLocaleString("en-US",{minimumFractionDigits:2,maximumFractionDigits:2});}
+function fail(m){err.textContent=m;err.style.display="block";out.style.display="none";}
+function show(h){err.style.display="none";out.innerHTML=h;out.style.display="block";out.scrollIntoView({behavior:"smooth",block:"nearest"});}
+f.addEventListener("submit",function(e){e.preventDefault();
+var dp=parseFloat(f.dep.value),a=parseFloat(f.dmg.value)||0,b=parseFloat(f.unp.value)||0;
+if(!(dp>0))return fail("Please enter your security deposit.");
+var ref=dp-a-b;show('<div>Expected refund</div><div class="big">'+money(Math.max(ref,0))+'</div><table><tr><td>Deposit</td><td>'+money(dp)+'</td></tr><tr><td>Deductions</td><td>'+money(a+b)+'</td></tr></table><p>'+(ref<0?"Deductions exceed the deposit.":"Normal wear and tear should not be deducted. Ask for itemised proof.")+'</p>');
+});
+})();
+</script>
+</body>
+</html>
